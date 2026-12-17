@@ -18,6 +18,8 @@ img{display:block;max-width:100%}[hidden]{display:none!important}ul{list-style:n
 .brand{width:112px}
 .menu{display:flex;gap:4px}.menu a{color:#dfe3ee;text-decoration:none;font-size:14px;font-weight:600;padding:7px 13px;border-radius:30px}
 .menu a:hover{background:rgba(255,255,255,.12)}.menu a.hot{background:var(--yellow);color:var(--navy)}
+.menu .sep{color:rgba(255,255,255,.35);padding:0 4px;align-self:center}.menu a.hot{margin-left:8px;font-weight:700}
+@media (max-width:760px){.menu .pc{display:none}}
 
 .rows{background:#fff;border-radius:10px;margin-top:10px;padding:1px 12px;}
 .rows>div{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eceaf2}
@@ -142,7 +144,7 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 }
 </style></head><body>
 <nav class="top"><div class="wrap"><img class="brand" src="img/logo.png" alt="SMART E class">
-<div class="menu"><a href="#curriculum">커리큘럼</a><a href="#books">교재</a><a href="#tools">수업자료</a></div></div></nav>
+<div class="menu"><a href="#curriculum">커리큘럼</a><a href="#books">교재</a><a href="#tools">수업자료</a><span class="sep pc" aria-hidden="true">|</span><a class="pc" href="SmartEClass_teacher_guide_A4.pdf" download="스마트이클래스_강사용안내.pdf">PDF 다운로드</a><a class="pc hot" href="#try">샘플이북·계정</a></div></div></nav>
 
 <header class="hero"><img class="bg" src="img/hero_web.jpg" alt="책을 타고 날아오르는 아이"><div class="wrap">
 <div class="herotext"><img class="herologo" src="img/logo.png" alt="SMART E class">
@@ -151,8 +153,8 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 </div>
 </div></header>
 
-<section id="curriculum"><div class="wrap"><div class="title"><span>CURRICULUM</span><h2>학습 로드맵</h2><p>파닉스 + 코스북 6개 레벨</p></div>
-<div class="levels"><article class="level l1"><div class="step"><em>STEP 1</em><h3>기초</h3><span>1–2학년</span></div><div class="shelf"><img class="" src="img/books_lv1.jpg" alt="기초 교재"></div><p><b>CoCo Phonics 1~6 · Super 1~3</b>Song &amp; Chant 등 음성언어 중심의 즐거운 놀이 영어</p></article><article class="level l2"><div class="step"><em>STEP 2</em><h3>초급</h3><span>Level 1·2</span></div><div class="shelf"><img class="" src="img/books_lv2.jpg" alt="초급 교재"></div><p><b>SMART E Class 12종</b>상황별 말하기, 문장 구조 이해, 4영역 통합 학습</p></article><article class="level l3"><div class="step"><em>STEP 3</em><h3>중급</h3><span>Level 3·4</span></div><div class="shelf"><img class="" src="img/books_lv3.jpg" alt="중급 교재"></div><p><b>SMART E Class 12종</b>주제 기반 말하기·쓰기, 요약·순서 정리, 추론 능력</p></article><article class="level l4"><div class="step"><em>STEP 4</em><h3>고급</h3><span>Level 5·6</span></div><div class="shelf"><img class="" src="img/books_lv4.jpg" alt="고급 교재"></div><p><b>SMART E Class 12종</b>발표 중심 학습, 서론·본론·결론의 논리적 표현</p></article></div></div></section>
+<section id="curriculum"><div class="wrap"><div class="title"><span>CURRICULUM</span><h2>학습 로드맵</h2><p>파닉스 + 통합코스북 6개 레벨</p></div>
+<div class="levels"><article class="level l1"><div class="step"><em>STEP 1</em><h3>기초</h3><span>1–2학년</span></div><div class="shelf"><img class="" src="img/books_lv1.jpg" alt="기초 교재"></div><p><b>CoCo Phonics 1~6 · Super CoCo 1~3 (총 9권)</b>Song &amp; Chant 등 음성언어 중심의 즐거운 놀이 영어</p></article><article class="level l2"><div class="step"><em>STEP 2</em><h3>초급</h3><span>Level 1·2</span></div><div class="shelf"><img class="" src="img/books_lv2.jpg" alt="초급 교재"></div><p><b>SMART E Class Level 1 (6권) · Level 2 (6권)</b>상황별 말하기, 문장 구조 이해, 4영역 통합 학습</p></article><article class="level l3"><div class="step"><em>STEP 3</em><h3>중급</h3><span>Level 3·4</span></div><div class="shelf"><img class="" src="img/books_lv3.jpg" alt="중급 교재"></div><p><b>SMART E Class Level 3 (6권) · Level 4 (6권)</b>주제 기반 말하기·쓰기, 요약·순서 정리, 추론 능력</p></article><article class="level l4"><div class="step"><em>STEP 4</em><h3>고급</h3><span>Level 5·6</span></div><div class="shelf"><img class="" src="img/books_lv4.jpg" alt="고급 교재"></div><p><b>SMART E Class Level 5 (6권) · Level 6 (6권)</b>발표 중심 학습, 서론·본론·결론의 논리적 표현</p></article></div></div></section>
 
 <section id="books" class="tint"><div class="wrap"><div class="title"><span>TEXTBOOKS</span><h2>교재 구성</h2><p>교재의 QR 코드로 음원·온라인 학습에 바로 연결됩니다</p></div>
 <div class="two"><article class="book coco"><img class="" src="img/cover_coco.jpg" alt="CoCo Phonics 교재"><h3>CoCo Phonics</h3><p>Student Book · Workbook · Storybook <br>QR(음원+게임)</p><small>알파벳부터 자음·모음까지 단계별 음가</small></article><article class="book smart"><img class="" src="img/cover_smart.jpg" alt="SMART E Class 교재"><h3>SMART E Class</h3><p>Student Book · Workbook <br>QR(음원)</p><small>주제별 스토리 리딩과 상황별 대화</small></article></div></div></section>
@@ -168,7 +170,7 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 <section><div class="wrap"><div class="title"><span>ONLINE</span><h2>온라인 학습 · 전자도서관</h2></div>
 <div class="two">
 <article class="online"><img class="" src="img/online.jpg" alt="온라인 학습 화면"><h3>온라인 학습</h3><p>교재 100% 연계 · AI Speaking<br>LMS 학습 현황 확인</p></article>
-<article class="online"><img class="" src="img/library.jpg" alt="전자도서관 화면"><h3>미국 원서 전자도서관</h3><p>2,300여 권 · 렉사일 기반<br>AI 도서 추천 · 독서 포트폴리오</p></article></div>
+<article class="online"><img class="" src="img/library.jpg" alt="전자도서관 화면"><h3>미국 원서 전자도서관</h3><p>2,500여 권 · 렉사일 기반<br>AI 도서 추천 · 독서 포트폴리오</p></article></div>
 <ul class="support"><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg></i><div><b>평가 · 학습관리</b><span>레벨테스트 · 성취도 평가 · 성적표 · LMS</span></div></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></i><div><b>방과후 운영 서류</b><span>연간계획표 · 일일계획 · 서식</span></div></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l8 5V5l-8 5H4zM18.500 9.500a4 4 0 0 1 0 5"/></svg></i><div><b>홍보 자료 지원</b><span>전단 · 안내문 · 온라인 템플릿</span></div></li></ul></div></section>
 
 <section id="try" class="try"><div class="wrap"><div class="title"><h2>샘플이북과 강사용 계정</h2><p>직접 열어보고 수업 화면을 확인하세요</p></div>
@@ -179,7 +181,7 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 <div class="accgrid">
 <div>
 <form id="acc-gate" autocomplete="off">
-<label for="acc-code">카톡으로 받은 확인 코드를 입력하세요</label>
+<label for="acc-code">안내받은 확인 코드를 입력하세요</label>
 <div class="gate"><input id="acc-code" type="text" inputmode="latin" autocapitalize="off" spellcheck="false" placeholder="확인 코드"><button type="submit">확인</button></div>
 <p id="acc-msg" role="status"></p>
 </form>
@@ -192,7 +194,6 @@ footer{padding:32px 0 26px}.contact{text-align:left}.down{display:none}
 </div>
 <div class="warn"><p class="alert">⚠ 비밀번호는<br><mark>정기적으로 변경</mark>됩니다</p><ul>
 <li>방과후 강사님을 위한 <b style="white-space:nowrap">프로그램 확인용</b> 샘플계정입니다.</li>
-<li>다른 용도의 사용이나 외부 공유는<br>삼가 주시기 바랍니다.</li>
 <li>문의: 1899-0597</li></ul></div>
 </div>
 </div>
